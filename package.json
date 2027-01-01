@@ -1,10 +1,27 @@
 {
-  "devDependencies": {
-    "daisyui": "^4.4.19",
-    "tailwindcss": "^3.3.5"
+  "name": "recipe-realm",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "supabase:login": "npx supabase login",
+    "supabase:deploy": "npx supabase functions deploy recipe-search",
+    "supabase:secrets": "npx supabase secrets set SPOONACULAR_API_KEY"
   },
   "dependencies": {
-    "preline": "^2.0.2",
-    "sweetalert2": "^11.10.1"
+    "@supabase/supabase-js": "^2.49.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.5"
   }
 }
